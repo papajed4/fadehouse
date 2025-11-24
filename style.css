@@ -1,0 +1,489 @@
+/* Built by Jed (@screwranger) */
+:root {
+    --black: #000000;
+    --white: #ffffff;
+    --brown-deep: #4B2E2A;
+    /* primary brown */
+    --brown-accent: #8B5E3C;
+    /* lighter accent */
+    --muted: #6b6b6b;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    color: var(--black);
+    background: var(--white);
+}
+
+/* NAVBAR BACKGROUND */
+.fade-nav {
+    background: linear-gradient(90deg, var(--black), #4934343f);
+    padding: 10px 0;
+}
+
+/* LOGO */
+.nav-logo {
+    width: 110px;
+    height: auto;
+}
+
+/* NAV LINKS */
+.navbar-nav .nav-link {
+    color: var(--white) !important;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 120%;
+    letter-spacing: 0.9px;
+    font-weight: 400;
+    transition: 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--brown-accent) !important;
+}
+
+/* FIX STACKING ON TABLETS */
+@media (max-width: 991px) {
+
+    /* Lg breakpoint and down */
+    .navbar-nav {
+        text-align: center;
+        gap: 10px !important;
+    }
+
+    .nav-logo {
+        width: 90px;
+    }
+}
+
+
+.secone {
+    background-image: linear-gradient(to top, rgba(111, 78, 55, 0.7), rgba(111, 78, 55, 0.1)),
+        url('1.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.titletexts {
+    font-family: "Lexend", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 1rem;
+    color: #333333;
+}
+
+
+/* HERO */
+.hero-section {
+    letter-spacing: 0.9px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.hero-section .btn-brown {
+    background-color: #6f4e37;
+    color: white;
+    border: 2px solid #6f4e37;
+    transition: 0.3s ease;
+    font-family: "Lexend", sans-serif;
+    font-style: normal;
+}
+
+.hero-section .btn-brown:hover {
+    background-color: transparent;
+    color: #ffffff;
+    border-color: #6f4e37;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero .bg-image {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.hero .overlay {
+    background: linear-gradient(180deg, rgba(11, 11, 11, 0.55), rgba(11, 11, 11, 0.45));
+    padding: 4rem;
+    border-radius: 18px
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 0.4rem
+}
+
+.hero p.lead {
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500
+}
+
+
+/* SECTION HEADINGS */
+.section-title {
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: var(--brown-deep)
+}
+
+.muted {
+    color: var(--muted)
+}
+
+
+.services-section {
+    background: #1a0f0a;
+}
+
+/* Image Card */
+.service-image-card {
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    transition: transform .3s ease;
+}
+
+.service-image-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Dark fade overlay */
+.service-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+    color: white;
+}
+
+/* Icon + text inside overlay */
+.icon-title {
+    text-align: left;
+}
+
+.icon-title i {
+    font-size: 30px;
+}
+
+.icon-title h5 {
+    margin: 0;
+    font-weight: 600;
+}
+
+/* REVIEW SECTION BACKGROUND */
+.reviews-section {
+    position: relative;
+    background-image: url('7.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 550px;
+    overflow: hidden;
+}
+
+.reviews-section .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(111, 78, 55, 0.9),
+            rgba(111, 78, 55, 0.7),
+            rgba(111, 78, 55, 0.9));
+    z-index: 1;
+}
+
+/* REVIEW ROWS */
+.review-row {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    z-index: 2;
+    padding: 18px 0;
+}
+
+/* TRACK (Animation Container) */
+.review-track {
+    display: inline-flex;
+    gap: 20px;
+    animation: slide-left 22s linear infinite;
+}
+
+/* Reverse direction */
+.review-track.reverse {
+    animation: slide-right 22s linear infinite;
+}
+
+/* Pause animation on hover */
+.review-track:hover {
+    animation-play-state: paused;
+}
+
+/* REVIEW CARD (Square Boxes) */
+.review-card {
+    min-width: 210px;
+    height: 210px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    padding: 20px;
+    color: white;
+    font-weight: 500;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    /* important */
+    justify-content: space-between;
+    /* important */
+    align-items: center;
+    backdrop-filter: blur(3px);
+    text-align: center;
+}
+
+.review-name {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+    margin-top: 10px;
+}
+
+
+/* ANIMATIONS */
+@keyframes slide-left {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes slide-right {
+    from {
+        transform: translateX(-50%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+
+/* HOVER — Stop scrolling */
+.review-track:hover {
+    animation-play-state: paused !important;
+}
+
+/* ANIMATIONS */
+@keyframes scroll-left {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes scroll-right {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+
+/* BARBER SECTION */
+.barber-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.barber-card:hover {
+    transform: translateY(-5px);
+    border-color: #e4c7b7;
+}
+
+.barber-img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE FIX FOR YOUR TARGET RESOLUTION */
+@media (max-width: 991px) {
+
+    #team h2,
+    #team p {
+        text-align: center;
+    }
+
+    .barber-card {
+        text-align: center;
+    }
+
+    #team .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .barber-img {
+        height: 25%;
+    }
+
+    .col-md-4.col-sm-6 {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .barber-img {
+        height: 180px;
+    }
+}
+
+
+/* GALLERY */
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px
+}
+
+/* CONTACT */
+.contact-card {
+    background: linear-gradient(180deg, var(--brown-deep), var(--black));
+    color: var(--white);
+    border-radius: 14px
+}
+
+.hero-cta {
+    position: relative;
+    height: 400px;
+    background: url('1.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Brown fade overlay */
+.hero-cta::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(60, 35, 20, 0.55);
+    /* Adjust darkness */
+    backdrop-filter: brightness(0.8);
+}
+
+/* Text container must stay above overlay */
+/* CTA background section */
+.cta-section {
+    height: 60vh;
+    background:
+        linear-gradient(rgba(57, 35, 20, 0.75), rgba(57, 35, 20, 0.75)),
+        /* brown fade */
+        url('1.jpg') center/cover no-repeat;
+    /* your background image */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cut {
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    letter-spacing: 2px;
+}
+
+/* White border button */
+.cta-section a {
+    font-family: "Lexend", sans-serif;
+    font-style: normal;
+    letter-spacing: 0.9px;
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 12px 32px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+/* Hover: brown background */
+.cta-section a:hover {
+    background: var(--brown-deep);
+    border-color: var(--brown-deep);
+    color: #fff;
+}
+
+
+
+
+/* FOOTER */
+footer {
+    padding: 2rem 0;
+    background: #0b0b0b;
+    color: rgba(255, 255, 255, 0.7)
+}
+
+/* FOOTER RESPONSIVE FIX */
+@media (max-width: 991px) {
+
+    /* Center all top columns */
+    footer .row.mb-5>div {
+        text-align: center;
+    }
+
+    footer .row.mb-5 img {
+        margin: 0 auto;
+        display: block;
+    }
+
+    /* Bottom bar */
+    footer .row.justify-content-between {
+        text-align: center;
+    }
+
+    footer .row.justify-content-between .col-md-6 {
+        margin-bottom: 15px;
+        text-align: center !important;
+    }
+
+    footer .row.justify-content-between .col-md-6.text-end {
+        text-align: center !important;
+    }
+}
